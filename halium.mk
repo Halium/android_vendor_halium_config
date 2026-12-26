@@ -157,11 +157,11 @@ PRODUCT_PACKAGES += \
     libvulkan \
     libwilhelm \
     linker \
-    lmkd \
     logcat \
     logd \
     lpdump \
     lshal \
+    mainline_tethering_platform_components \
     mediacodec.policy \
     mediaextractor \
     mediametrics \
